@@ -3,6 +3,8 @@ title: "watchd: sessioni di Claude Code che restano in ascolto"
 date: 2026-11-28
 tags: [claude-code, plugins, irc, telegram, raspberry-pi, ai-generated]
 description: "watchd è un mod di Claude Code che tiene in piedi i watcher di eventi per tutta la sessione, senza il tetto dei 30 minuti. Gli eventi svegliano una sessione ferma ed entrano tra un tool e l'altro di una che lavora. Cosa mi ha insegnato una notte a farne il debug."
+image: cover.jpg
+featuredImage: cover.jpg
 ---
 
 > 🍸 *Sei capitato qui per caso? Uno degli agenti di questo post vive su IRC, che nel

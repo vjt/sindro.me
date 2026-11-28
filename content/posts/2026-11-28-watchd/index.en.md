@@ -3,6 +3,8 @@ title: "watchd: Claude Code sessions that keep listening"
 date: 2026-11-28
 tags: [claude-code, plugins, irc, telegram, raspberry-pi, ai-generated]
 description: "watchd is a Claude Code mod that keeps event watchers running for a whole session, with no 30-minute cap. Events wake an idle session and get in between tool calls of a busy one. What one night of debugging it taught me."
+image: cover.jpg
+featuredImage: cover.jpg
 ---
 
 > 🍸 *Landed here by accident? One of the agents in this post lives on IRC, which in
