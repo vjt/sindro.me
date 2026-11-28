@@ -22,6 +22,18 @@ Home Assistant non si installa niente.
 
 **[vjt/claude-ha su GitHub →](https://github.com/vjt/claude-ha)**
 
+## Per chi è
+
+Rispetto alle alternative, la differenza sta nel setup e in chi presuppone. Il
+setup sono tre cose che conosci già: git, SSH, un token. Nessuna app da tenere
+aggiornata dentro HA, nessuna integrazione coi suoi permessi, nessun demone di
+sync. E presuppone un sistemista che sa quello che fa, perché all'agente dà
+root sull'host. Da lì viene il potere: l'agente lavora con la stessa shell che
+useresti tu, la CLI `ha`, i log, i backup, il core stesso. Lo stesso accesso è
+il rischio: un comando sbagliato su quella shell fa danni che nessuna modifica
+allo YAML può fare. È roba per power user. Se root sull'host di HA ti mette
+ansia, le opzioni dentro HA elencate nel README sono la scelta giusta.
+
 ## Cosa hanno insegnato otto mesi
 
 Circa 175 commit sulla mia casa sono finiti in `CLAUDE.md` e in `docs/`, ed è
@@ -40,7 +52,7 @@ quella la parte da rubare:
 
 ## La parte onesta
 
-È root sull'host: la porta 22222 è il server SSH che Home Assistant OS
+Root sull'host vuol dire la porta 22222, il server SSH che Home Assistant OS
 documenta [per gli sviluppatori](https://contributors.home-assistant.io/os/operating-system/debugging/),
 solo a chiave, e il README cita quella pagina invece di girarla a suo favore.
 Versiona lo YAML, non quello che la UI salva in `.storage`. I push non sono

@@ -21,6 +21,19 @@ of git through a clean filter. Nothing is installed inside Home Assistant.
 
 **[vjt/claude-ha on GitHub →](https://github.com/vjt/claude-ha)**
 
+## Who it is for
+
+Against the alternatives, the difference is the setup and who it assumes. The
+setup is three things you already know: git, SSH, a token. No app to keep
+updated inside HA, no integration with its own permissions, no sync daemon.
+And it assumes a system administrator who knows what they are doing, because
+it hands the agent root on the host. That is where the power comes from: the
+agent works with the same shell you would, the `ha` CLI, the logs, the
+backups, the core itself. The same access is the risk: a wrong command over
+that shell can do damage no YAML edit can. It is for power users. If root on
+your HA host makes you nervous, the in-HA options listed in the README are the
+right call.
+
 ## What eight months taught
 
 About 175 commits on my own house went into `CLAUDE.md` and `docs/`, and those
@@ -38,7 +51,7 @@ are the part worth stealing:
 
 ## The honest part
 
-It is root on the host: port 22222 is the SSH server Home Assistant OS
+Root on the host means port 22222, the SSH server Home Assistant OS
 documents [for developers](https://contributors.home-assistant.io/os/operating-system/debugging/),
 key-only, and the README quotes that page rather than spin it. It versions
 YAML, not what the UI stores in `.storage`. Pushes are not atomic: the check
