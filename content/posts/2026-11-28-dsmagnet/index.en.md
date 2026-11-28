@@ -21,7 +21,7 @@ and sorting.
 **[Install it on your DS: latest release →](https://github.com/vjt/dsmagnet/releases/latest)**
 · [all releases](https://github.com/vjt/dsmagnet/releases)
 
-![dsmagnet on an iPhone: the add form, the filters and the downloads, names blurred](/posts/2026-11-28-dsmagnet/screenshot.jpg)
+![dsmagnet on a phone: the add form, the filters and the downloads (sample data)](/posts/2026-11-28-dsmagnet/screenshot.jpg)
 
 DSM serves it from its own web server and it uses your DSM login, 2-step code
 included (iOS fills it in). There is no container, no extra port and no second

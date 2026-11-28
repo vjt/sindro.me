@@ -21,7 +21,7 @@ upload, pausa, riprendi, togli, filtri e ordinamento.
 **[Installala sul tuo DS: ultima release →](https://github.com/vjt/dsmagnet/releases/latest)**
 · [tutte le release](https://github.com/vjt/dsmagnet/releases)
 
-![dsmagnet su iPhone: il campo per aggiungere, i filtri e i download, nomi sfocati](/posts/2026-11-28-dsmagnet/screenshot.jpg)
+![dsmagnet sul telefono: il campo per aggiungere, i filtri e i download (dati di esempio)](/posts/2026-11-28-dsmagnet/screenshot.it.jpg)
 
 La serve DSM dal suo server web e usa il tuo login DSM, codice a due fattori
 compreso (iOS te lo compila). Niente container, niente porte in più, nessun
