@@ -23,6 +23,7 @@ defaultContentLanguageInSubdir = false
   og_image = "/sindrome.png"
   dark_mode = true
   boot_splash = true
+  xmas = true  # Dec 1 - Jan 6 in the reader's clock, see layouts/partials/xmas.html
   foot_image = "/glider.png"
   foot_link = "http://catb.org/jargon"
   foot_alt = "Hacker Emblem — The Glider from Conway's Game of Life"

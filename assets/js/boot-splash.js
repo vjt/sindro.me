@@ -46,6 +46,16 @@
     lines = defaultLines;
   }
 
+  // Christmas (layouts/partials/xmas.html sets the class): a few more lines
+  // before the last one.
+  if (document.documentElement.classList.contains('xmas')) {
+    lines = lines.slice(0, -1).concat([
+      { cls: '',     text: '[    0.851225] usb 1-1.2: new full-speed USB device: Sleigh Controller (8 reindeer, 1 red nose)' },
+      { cls: 'ok',   text: '[    0.858103] systemd[1]: Started santa.service - Naughty/Nice List Evaluator.' },
+      { cls: 'ok',   text: '[    0.864412] snowd[25]: flakes falling, 0 shovels allocated' }
+    ], lines.slice(-1));
+  }
+
   var log = document.getElementById('boot-log');
   var brand = document.getElementById('boot-brand');
   if (!log) return;

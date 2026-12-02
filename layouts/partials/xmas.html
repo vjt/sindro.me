@@ -1,0 +1,75 @@
+{{/*
+  Christmas: snow, a Santa hat on the avatar and on the brand, a few extra
+  lines in the boot splash. On while params.xmas is true, and only from
+  December 1st to January 6th in the reader's own clock, so it switches
+  itself off after the Epiphany even if nobody touches the config.
+*/}}
+<script>
+  (function () {
+    var d = new Date(), m = d.getMonth();
+    if (m === 11 || (m === 0 && d.getDate() <= 6)) document.documentElement.classList.add('xmas');
+  })();
+</script>
+<style>
+  :root {
+    --xmas-hat: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 90'%3E%3Cpath d='M16 70C22 38 50 8 84 9c19 1 30 14 25 32-6-8-16-11-24-7 6 12 10 24 13 36z' fill='%23c8102e'/%3E%3Cpath d='M30 62C40 38 58 22 80 19' fill='none' stroke='%23e8455c' stroke-width='5' stroke-linecap='round' opacity='.7'/%3E%3Crect x='6' y='60' width='104' height='24' rx='12' fill='%23f6f6f6'/%3E%3Crect x='6' y='74' width='104' height='10' rx='5' fill='%23dcdcdc'/%3E%3Ccircle cx='108' cy='44' r='11' fill='%23f6f6f6'/%3E%3Ccircle cx='111' cy='47' r='6' fill='%23e2e2e2'/%3E%3C/svg%3E");
+  }
+  /* The avatar: a 150px circle with a 3px border, centred in the sidebar. */
+  .xmas .sidebar-about .brand > a:has(> img) {
+    position: relative;
+    display: block;
+    width: 156px;
+    margin: 0 auto;
+  }
+  .xmas .sidebar-about .brand > a:has(> img)::after {
+    content: "";
+    position: absolute;
+    top: -34px;
+    left: 26px;
+    width: 112px;
+    height: 84px;
+    background: var(--xmas-hat) no-repeat center / contain;
+    transform: rotate(-8deg);
+    pointer-events: none;
+  }
+  /* The brand in the header (narrow screens) and at the end of the splash. */
+  .xmas .site-header .header-brand,
+  .xmas #boot-brand {
+    position: relative;
+  }
+  .xmas .site-header .header-brand {
+    display: inline-block;
+  }
+  .xmas .site-header .header-brand::before,
+  .xmas #boot-brand::before {
+    content: "";
+    position: absolute;
+    background: var(--xmas-hat) no-repeat center / contain;
+    transform: rotate(-24deg);
+    pointer-events: none;
+  }
+  .xmas .site-header .header-brand::before {
+    top: -0.55em;
+    left: -0.6em;
+    width: 1.5em;
+    height: 1.1em;
+  }
+  .xmas #boot-brand::before {
+    top: -0.45em;
+    left: calc(50% - 2.55em);
+    width: 1.3em;
+    height: 1em;
+  }
+  .xmas-snow {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 10000;
+    pointer-events: none;
+  }
+  @media print {
+    .xmas-snow, .xmas .sidebar-about .brand > a::after, .xmas .header-brand::before { display: none; }
+  }
+</style>
+{{ with resources.Get "js/xmas.js" }}{{ with . | minify | fingerprint }}<script defer src="{{ .RelPermalink }}"></script>{{ end }}{{ end }}
