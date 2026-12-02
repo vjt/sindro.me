@@ -1,7 +1,8 @@
 // Snow, while <html> has the `xmas` class (set by layouts/partials/xmas.html).
 // A canvas over the text but under the header and banners, clicks go through
-// it; over the boot splash while it lasts. Sparse and faint on purpose. Nothing for readers who asked for reduced motion; stops
-// with the tab hidden (requestAnimationFrame does that by itself).
+// it; over the boot splash while it lasts. Sparse and faint on purpose.
+// Nothing for readers who asked for reduced motion; stops with the tab
+// hidden (requestAnimationFrame does that by itself).
 (function () {
   var root = document.documentElement;
   if (!root.classList.contains('xmas')) return;
