@@ -1,6 +1,6 @@
 // Snow, while <html> has the `xmas` class (set by layouts/partials/xmas.html).
-// A canvas over everything, clicks go through it. Sparse on purpose: it falls
-// over the text. Nothing for readers who asked for reduced motion; stops
+// A canvas over the text but under the header and banners, clicks go through
+// it; over the boot splash while it lasts. Sparse and faint on purpose. Nothing for readers who asked for reduced motion; stops
 // with the tab hidden (requestAnimationFrame does that by itself).
 (function () {
   var root = document.documentElement;
@@ -25,7 +25,7 @@
       vy: 0.25 + r * 0.22,         // bigger = closer = faster
       phase: Math.random() * 6.283,
       sway: 0.004 + Math.random() * 0.01,
-      alpha: 0.35 + Math.random() * 0.45
+      alpha: 0.12 + Math.random() * 0.26
     };
   }
 
@@ -41,10 +41,12 @@
     flakes.length = n;
   }
 
-  // White on a dark page (and on the black boot splash), pale blue on a light one.
+  // Pale grey-blue on a dark page (and on the black boot splash), a darker
+  // blue on a light one. Over the splash (z-index 9999) only while it is there.
   function colour() {
-    var dark = root.classList.contains('dark-theme') || document.getElementById('boot-splash');
-    return dark ? '255,255,255' : '120,160,205';
+    var splash = document.getElementById('boot-splash');
+    canvas.style.zIndex = splash ? '10000' : '';
+    return root.classList.contains('dark-theme') || splash ? '200,212,230' : '110,150,195';
   }
 
   var rgb = colour(), frames = 0;
