@@ -208,6 +208,8 @@ Assistant:
 - nelle opzioni, «Listening pads»: quali DualSense ascoltano, tra quelli che
   la console ha visto.
 
+![La pagina della console in Home Assistant: l'interruttore Microphone e Reset yells accanto ai comandi del gioco, Yells today tra i sensori, lo slider Yell threshold a -25 dBFS sotto i limiti](/posts/2026-12-19-yell-guard/ha-controls.jpg)
+
 Tutto spento finché un admin non lo accende, e solo un admin lo cambia, come
 per i limiti. Ci sono anche dei limiti onesti, e il README li dice: un pad
 mutato, spostato o spento non sente niente, e la console non lo impedisce, lo

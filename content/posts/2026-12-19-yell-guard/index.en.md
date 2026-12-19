@@ -204,6 +204,8 @@ yell. The rest is Home Assistant's:
 - in the options, "Listening pads": which DualSense pads listen, among those
   the console has seen.
 
+![The console's page in Home Assistant: the Microphone toggle and Reset yells next to the play controls, Yells today among the sensors, the Yell threshold slider at -25 dBFS under the limits](/posts/2026-12-19-yell-guard/ha-controls.jpg)
+
 All of it off until an admin turns it on, and only an admin can change it, as
 with the limits. There are honest limits too, and the README spells them
 out: a pad muted, moved away or switched off hears nothing, and the console
