@@ -142,9 +142,15 @@ of bugs fixed, not of games that run.
 Spider-Man: Miles Morales is the case in point. I tried it again today on the
 official 0.22.0: the menu is fine, then I load my save and the GPU crashes,
 twice out of two. With the open fixes the city loads and I can swing through it.
-One of those, [#5739](https://github.com/shadps4-emu/shadPS4/pull/5739), was also
-reported to make the first Marvel's Spider-Man more stable, on a graphics card I
-don't own.
+
+One of those, [#5739](https://github.com/shadps4-emu/shadPS4/pull/5739), goes
+beyond Miles. On the project's Discord people have been asking for the first
+Marvel's Spider-Man since 2024, and this October it was still reported to hang or
+crash NVIDIA cards. I don't own one. Half an hour after I opened the pull request,
+somebody who does wrote that the crashes were gone. Six days later they had
+finished the first part of the game, on one of the project's test builds. It still
+stutters, and for at least one other person a later test build doesn't run it at
+all.
 
 ## A multiplier
 
