@@ -26,9 +26,11 @@ rischia il ban, e mi sembra giusto. Poi sono andato sul loro Discord e ho
 chiesto: sono un software engineer, non un programmatore di GPU, un LLM lo so
 usare, posso contribuire così?
 
-La risposta è stata sì, basta che non siano duemila righe di slop. Quindi ogni
-mia pull request dice che la modifica l'ha fatta Claude e che io l'ho solo
-provata, e tutte tranne una aggiungono meno di cento righe.
+La risposta è stata sì, basta che non siano duemila righe di slop e che le
+descrizioni siano scritte a mano. Quindi ogni mia pull request dice che la
+modifica l'ha fatta Claude e che io l'ho solo provata, e tutte tranne una
+aggiungono meno di cento righe. Anche le descrizioni sono scritte a mano. A
+quattro mani: due sono mie, due del robot.
 
 ## Occhi e mani
 

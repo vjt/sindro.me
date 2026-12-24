@@ -26,9 +26,11 @@ get you banned, and rightly so. Then I went on their Discord and asked: I'm a
 software engineer, not a GPU programmer, I know how to work with an LLM, can I
 contribute that way?
 
-The answer was yes, as long as it wasn't two thousand lines of slop. So every
-pull request of mine says that Claude made the change and that I only tested
-it, and all but one add fewer than a hundred lines.
+The answer was yes, as long as it wasn't two thousand lines of slop and the
+descriptions were written by hand. So every pull request of mine says that
+Claude made the change and that I only tested it, and all but one add fewer
+than a hundred lines. The descriptions are written by hand too. Four hands:
+two are mine, two are the robot's.
 
 ## Eyes and hands
 
