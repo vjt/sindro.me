@@ -7,8 +7,6 @@ image: cover.jpg
 featuredImage: cover.jpg
 ---
 
-![A robot marionette plays with a gamepad among its work tools, while a spiral of numbers opens beside it and a person above holds the strings](/posts/2026-12-24-ps4-emulator-without-gpu-programming/cover.jpg)
-
 [shadPS4](https://github.com/shadps4-emu/shadPS4) is an open source PlayStation 4
 emulator. Version 0.22.0 came out yesterday with seven pull requests of mine
 in it. Put together they add 28 lines and remove 5. The code was written by
