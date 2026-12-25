@@ -49,3 +49,8 @@
     #boot-brand { font-size: 24px; }
   }
 </style>
+<script>
+  // ?slop=0: no splash. It counts as already seen, so the check that follows in
+  // baseof.html takes it away before the first paint. Christmas: see xmas.html.
+  if (/[?&]slop=0(&|$)/.test(location.search)) localStorage.setItem('boot-done', Date.now());
+</script>

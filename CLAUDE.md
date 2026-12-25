@@ -99,6 +99,7 @@ Forked from Poison/Hyde, completely rewritten CSS. Git submodule at `themes/sind
 - **Light-first** with system-aware dark mode (`prefers-color-scheme`)
 - **No-FOUC** — inline script in `<head>` applies dark class before paint
 - **Boot splash** — Linux kernel boot sequence on first visit (`sessionStorage`)
+- **`?slop=0`** — add it to any URL for a reader who is bothered by them: no boot splash, no Christmas (`boot-splash.html`, `xmas.html`)
 
 ### Key files
 - `assets/css/layout.css` — CSS Grid, breakpoints, responsive

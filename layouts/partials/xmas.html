@@ -3,9 +3,13 @@
   lines in the boot splash. On while params.xmas is true, and only from
   December 1st to January 6th in the reader's own clock, so it switches
   itself off after the Epiphany even if nobody touches the config.
+  ?slop=0 turns it off for the reader, in that tab, on the next pages too; the
+  boot splash goes with it (boot-splash.html).
 */}}
 <script>
   (function () {
+    if (/[?&]slop=0(&|$)/.test(location.search)) sessionStorage.setItem('slop', '0');
+    if (sessionStorage.getItem('slop') === '0') return;
     var d = new Date(), m = d.getMonth();
     if (m === 11 || (m === 0 && d.getDate() <= 6)) document.documentElement.classList.add('xmas');
   })();
